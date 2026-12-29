@@ -11,11 +11,11 @@ Every software category must use a level-two heading and exactly one GitHub Mark
 
 | Project | Goggles | Description |
 | --- | --- | --- |
-| [Project name](https://example.org/) | Goggles 3 | Describe the feature and any limits. |
+| [Project name](https://example.org/) | ![Goggles 3](badges/g3.svg) | Describe the feature and any limits. |
 ```
 
 - **Project** starts with a link to the official project, repository or release.
-- **Goggles** names the precise models. Include relevant firmware in backticks. Use “File-based” for offline tools and “revision unspecified” when the source omits the revision.
+- **Goggles** uses the local model badges from [the contributor guide](CONTRIBUTING.md#model-badges) with exact model names as alt text. Separate badges with spaces. Colors identify models only. Keep the guide and SVG files in sync. Include relevant firmware in backticks. Use “File-based” for offline tools and “revision unspecified” when the source omits the revision.
 - **Description** explains the feature, prerequisites and limitations. For video tools, make the direction clear. Bold alpha, beta, experimental and untested labels.
 - Keep each row on one line. Escape literal pipes. Leave a blank line before and after the table.
 - Group models only when features and support status match. Split rows when they differ. Keep each project in its primary category.
