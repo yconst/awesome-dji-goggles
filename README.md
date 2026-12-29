@@ -8,7 +8,6 @@ Fly an analog tiny whoop with your DJI goggles, or explore experimental HDZero r
 - [Simulator and desktop video in](#simulator-and-desktop-video-in)
 - [Live video out and streaming](#live-video-out-and-streaming)
 - [On-screen display and recordings](#on-screen-display-and-recordings)
-- [Official DJI utilities](#official-dji-utilities)
 - [Visor plugins](#visor-plugins)
 - [Tinkerglass plugins](#tinkerglass-plugins)
 - [WTFOS packages](#wtfos-packages)
@@ -99,15 +98,6 @@ Show a spectator what the pilot sees, record on a computer or broadcast a flight
 | [HD FPV Video Tool](https://github.com/shellixyz/hd_fpv_video_tool) | File-based | Generates overlay frames from MSP-OSD `.osd` files or burns telemetry into video on Unix-like systems. No goggles connection required. |
 | [O3 Overlay Tool](https://github.com/xNuclearSquirrel/O3_OverlayTool) | File-based | Render O3 `.osd` data onto video. The author recommends the air unit recording for best results. |
 | [WTFOsd](https://gitlab.com/timod/WTFOsd) | File-based | Work with recorded WTFOS telemetry overlays. |
-
-## Official DJI utilities
-
-| Project | Goggles | Description |
-| --- | --- | --- |
-| [DJI Fly](https://www.dji.com/downloads/djiapp/dji-fly) | ![Goggles 2](badges/g2.svg) ![Goggles Integra](badges/integra.svg) ![Goggles 3](badges/g3.svg) ![Goggles N3](badges/n3.svg) ![FPV Goggles V2](badges/v2.svg) (V2 with DJI Avata) | Mobile firmware updates with a compatible aircraft. Live viewing depends on the aircraft and goggles pairing. |
-| [DJI Assistant 2 (Consumer Drones Series)](https://www.dji.com/downloads/softwares/dji-assistant-2-consumer-drones-series) | ![Goggles 2](badges/g2.svg) ![Goggles Integra](badges/integra.svg) ![Goggles 3](badges/g3.svg) ![Goggles N3](badges/n3.svg) ![FPV Goggles V2](badges/v2.svg) (V2 with DJI Avata) | Desktop firmware updates. Check the edition specified in your model’s manual. |
-
-DJI firmware references cover [Goggles 3](https://dl.djicdn.com/downloads/DJI_Goggles_3/DJI_Goggles_3_User_Manual_EN.pdf#page=35), [Goggles N3](https://dl.djicdn.com/downloads/DJI_Goggles_N3/DJI_Goggles_N3_User_Manual_en.pdf#page=25), [Goggles 2](https://dl.djicdn.com/downloads/DJI_Goggles_2/User_Manual/20230428/DJI_Goggles_2_User_Manual_v1.0_en.pdf#page=44), [Goggles Integra](https://dl.djicdn.com/downloads/DJI_Goggles_Integra/20230328/DJI_Goggles_Integra_User_Manual_EN.pdf) and [FPV Goggles V2 with DJI Avata](https://dl.djicdn.com/downloads/DJI_Avata/20230328/DJI_Avata_Release_Notes_en.pdf#page=2). Follow the relevant manual for which devices to connect.
 
 ## Visor plugins
 
@@ -204,7 +194,6 @@ Models here identify research targets. Some projects have no working release.
 | [DVCA](https://github.com/d4rken-org/fpv-dvca) | ![FPV Goggles V1](badges/v1.svg) ![FPV Goggles V2](badges/v2.svg) | **Archived**. Android companion with multi-goggle viewing. |
 | [AnalG3N](https://github.com/0x796935/AnalG3N) | ![Goggles 3](badges/g3.svg) | **Archived**. Early analog receiver implementation. Development moved to Tinkerglass. |
 | [Analog-N3](https://github.com/TamairNV/analog-n3) | ![Goggles N3](badges/n3.svg) | **Archived**. Discontinued standalone receiver. Its work continues in Tinkerglass. |
-| [DJI Virtual Flight](https://support.dji.com/help/content?customId=01700008917&lang=en&re=US&spaceId=17) | ![FPV Goggles V2](badges/v2.svg) ![Goggles 2](badges/g2.svg) ![Goggles Integra](badges/integra.svg) | Legacy mobile simulator. The Windows edition has different controller and headset restrictions. |
 
 ## Contributing
 
