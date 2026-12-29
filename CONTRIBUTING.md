@@ -19,7 +19,7 @@ What you personally tested, if anything:
 
 1. Fork the repository and create a branch, or [edit the README on GitHub](https://github.com/yconst/awesome-dji-goggles/edit/main/README.md).
 2. Choose the category that best matches the primary use. Simulator video travels into the goggles. A spectator feed travels out of them.
-3. Find the category’s `<details>` block and add a row inside its table using the example below. Keep the header **Project | Goggles | Description**. For a new category, follow the expandable template in [AGENTS.md](AGENTS.md) and link it under the relevant goal in Contents.
+3. Add a row to the existing table using the example below. Keep the header **Project | Goggles | Description**. If adding a category, update Contents in the same order.
 4. Preview the rendered README. Check that the row has three cells, all badges load and the links open. If working locally, run `git diff --check`.
 5. Open a pull request against `main`. Link the release notes, manual or maintainer documentation supporting each model and feature. Explain any conflicting evidence.
 
@@ -46,26 +46,11 @@ Copy the Markdown from the right column. Use a space between badges when multipl
 | ![Goggles 3](badges/g3.svg) | `![Goggles 3](badges/g3.svg)` |
 | ![Goggles N3](badges/n3.svg) | `![Goggles N3](badges/n3.svg)` |
 
-## Release status and licensing
-
-Place one badge at the start of the description when the project documents its status. Leave it out if the stage is unknown. A successful build alone does not establish hardware support.
-
-| Stage | Markdown |
-| --- | --- |
-| ![Stable](badges/stable.svg) | `![Stable](badges/stable.svg)` |
-| ![Beta](badges/beta.svg) | `![Beta](badges/beta.svg)` |
-| ![Alpha](badges/alpha.svg) | `![Alpha](badges/alpha.svg)` |
-| ![Experimental](badges/experimental.svg) | `![Experimental](badges/experimental.svg)` |
-| ![Proof of concept](badges/proof-of-concept.svg) | `![Proof of concept](badges/proof-of-concept.svg)` |
-| ![Archived](badges/archived.svg) | `![Archived](badges/archived.svg)` |
-
-Add a verified license family or pricing note after the project link, for example `<br><sub>MIT</sub>` or `<br><sub>Commercial</sub>`. Public source alone does not establish an open-source license.
-
 ## Compatibility checklist
 
 - Keep FPV Goggles V2 distinct from Goggles 2. Never infer compatibility from a similar name.
 - Preserve the exact firmware string in backticks beside the badge. Distinguish a tested version from a required version.
-- Split rows when features or support levels differ. Add the relevant stage badge and explicitly mark **Untested** hardware. Color identifies the model only.
+- Split rows when features or support levels differ. Mark **Alpha**, **Beta**, **Experimental** or **Untested** in the description. Color identifies the model only.
 - Mention paid features, required hardware and relevant limitations. Distinguish a maintainer report from your own test.
 - Use plain text for `File-based` tools or an unspecified revision. For a new model, include a local SVG with a distinct color, readable label and matching alt text. Add it to this guide.
 
